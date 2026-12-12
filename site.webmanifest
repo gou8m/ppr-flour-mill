@@ -1,0 +1,10 @@
+{
+  "name": "P.P.R Flour Mill",
+  "short_name": "P.P.R Mill",
+  "description": "Chilli, turmeric, groundnut, rice, maize, dals and all types of flour, ground fresh in Rekampalle, Telangana.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#0F1B2D",
+  "theme_color": "#FFC61A",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml" }]
+}
